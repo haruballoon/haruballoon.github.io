@@ -1,6 +1,6 @@
 # 하루벌룬 (Haru. EVENT BALLOON) — 공식 홈페이지
 
-지인분 풍선사업 **하루벌룬 (구. 팡타지파티)** 의 공식 홈페이지입니다.
+지인분 풍선사업 **하루벌룬 (Haru. EVENT BALLOON)** 의 공식 홈페이지입니다.
 정적 사이트(HTML/CSS/JS)라서 별도 빌드 없이 열거나, GitHub Pages·Netlify 등에 그대로 올릴 수 있습니다.
 
 - **라이브** : https://haruballoon.github.io/
